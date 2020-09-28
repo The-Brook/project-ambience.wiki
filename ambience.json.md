@@ -10,7 +10,7 @@
   ┕━📜 <b>channels</b>: The used channels.
     ┕━💬 <b>score_name</b>: The name used for the scoreboards. Must be at most 16 characters long.
     ┕━💬 <b>display_name</b>: The name that will be displayed.
-    ┕━💬 <b>type</b>: Can be the following values: music, ambient_loop, ambient, event_sound. See also <a href="https://github.com/The-Brook/project-ambience/wiki/Channels">Channels</a>.
+    ┕━💬 <b>type</b>: Can be the following values: music, ambient_loop, ambient & event_sound. See also <a href="https://github.com/The-Brook/project-ambience/wiki/Channels">Channels</a>.
   ┕━📜 <b>sounds</b>: The sounds that will be loaded.
     ┕━🔹 A sound.
       ┕━💬 <b>file</b>: The relative to the file from the musics/ directory.
