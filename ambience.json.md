@@ -5,8 +5,8 @@
 <pre>
 🔹 root object
   ┕━🔹 <b>config</b>: The config of Project Ambience.
-    ┕━🔹 <b>data_pack_meta</b>: The data pack metadata following [pack.mcmeta format](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack#Creating_an_MCMETA_file).
-    ┕━🔹 <b>resource_pack_meta</b>: The resource pack metadata following [pack.mcmeta format](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack#Creating_an_MCMETA_file).
+    ┕━🔹 <b>data_pack_meta</b>: The data pack metadata following <a href="https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack#Creating_an_MCMETA_file">pack.mcmeta format</a>.
+    ┕━🔹 <b>resource_pack_meta</b>: The resource pack metadata following <a href="https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack#Creating_an_MCMETA_file">pack.mcmeta format</a>.
   ┕━📜 <b>channels</b>: The used channels.
     ┕━💬 <b>score_name</b>: The name used for the scoreboards. Must be at most 16 characters long.
     ┕━💬 <b>display_name</b>: The name that will be displayed.
